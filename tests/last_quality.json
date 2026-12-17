@@ -1,0 +1,157 @@
+[
+    [
+        "S1 every admin page redirects to login when signed out",
+        true,
+        ""
+    ],
+    [
+        "S2 signed out POST actions rejected",
+        true,
+        ""
+    ],
+    [
+        "S3 API endpoints need login",
+        true,
+        ""
+    ],
+    [
+        "S4 same error for wrong username and wrong password",
+        true,
+        "Wrong username or password. | Wrong username or password."
+    ],
+    [
+        "S5 account locked after 5 wrong tries (correct password refused)",
+        true,
+        "Too many attempts. Please wait 15 minutes and try again."
+    ],
+    [
+        "S5b lock lifted after window (cleared for test)",
+        true,
+        ""
+    ],
+    [
+        "S6 every admin POST without CSRF token returns 400",
+        true,
+        ""
+    ],
+    [
+        "S6b nothing changed by CSRF-less posts",
+        true,
+        ""
+    ],
+    [
+        "S7 SQL injection strings in search boxes and login are harmless",
+        true,
+        ""
+    ],
+    [
+        "S8 XSS payload is escaped in public page, admin list and editor",
+        true,
+        ""
+    ],
+    [
+        "S9 enquiry form XSS escaped in dashboard; CSV formula neutralised",
+        true,
+        ""
+    ],
+    [
+        "S10 script, SVG, HTML and disguised files are refused; no PHP in uploads",
+        true,
+        "before 17 after 17"
+    ],
+    [
+        "S10b uploads folder has a no-script rule",
+        true,
+        ""
+    ],
+    [
+        "S11 database, includes, tests and scripts are not downloadable",
+        true,
+        ""
+    ],
+    [
+        "S12 admin sends noindex header and no-store",
+        true,
+        ""
+    ],
+    [
+        "S12b session cookie HttpOnly + SameSite=Strict (Secure is added on https)",
+        true,
+        ""
+    ],
+    [
+        "S13 admin is not linked from the public site or sitemap",
+        true,
+        ""
+    ],
+    [
+        "S13b admin page has noindex meta",
+        true,
+        ""
+    ],
+    [
+        "S14 session expires after 60 minutes idle",
+        true,
+        ""
+    ],
+    [
+        "S15 logout ends the session",
+        true,
+        ""
+    ],
+    [
+        "Q1 every JSON-LD block parses",
+        true,
+        ""
+    ],
+    [
+        "Q2 schema URLs are absolute",
+        true,
+        ""
+    ],
+    [
+        "Q3 no broken internal links",
+        true,
+        ""
+    ],
+    [
+        "Q4 no broken images",
+        true,
+        ""
+    ],
+    [
+        "Q5 every img tag has an alt attribute",
+        true,
+        ""
+    ],
+    [
+        "Q6 exactly one H1 per page",
+        true,
+        "[]"
+    ],
+    [
+        "Q7 media library: no site image without alt",
+        true,
+        ""
+    ],
+    [
+        "Q8 canonical present and absolute on every page",
+        true,
+        ""
+    ],
+    [
+        "Q9 thank you page is noindex and out of the sitemap",
+        true,
+        ""
+    ],
+    [
+        "Q10 placeholder service pages return 404 and are not in the sitemap",
+        true,
+        ""
+    ],
+    [
+        "Q11 SEO tags are in the server HTML (title, description, H1, canonical)",
+        true,
+        ""
+    ]
+]

@@ -1,0 +1,76 @@
+{
+    "\/index.php": {
+        "status": 200,
+        "title": "Plumber in Houston, TX | Bright Tide Plumbing",
+        "description": "Need a plumber in Houston, TX? Leak repair, drain cleaning, water heaters, toilets and faucets. Request a quote and tell us what is going on.",
+        "h1": "Water where it belongs. Plumbing fixed properly across Houston.",
+        "canonical": "http:\/\/127.0.0.1:8100\/",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "Plumber",
+        "images": 26,
+        "img_missing_alt": 0,
+        "words": 1503
+    },
+    "\/services.php": {
+        "status": 200,
+        "title": "Plumbing Services in Houston, TX | Bright Tide Plumbing",
+        "description": "Leak repair, drain cleaning, water heaters, toilets, faucets, disposals and sump pumps across Houston, TX and nearby areas.",
+        "h1": "Plumbing services in Houston and nearby.",
+        "canonical": "http:\/\/127.0.0.1:8100\/services.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "Plumber",
+        "images": 15,
+        "img_missing_alt": 0,
+        "words": 754
+    },
+    "\/about.php": {
+        "status": 200,
+        "title": "About | Bright Tide Plumbing, Plumber in Houston, TX",
+        "description": "Meet the local plumbing team behind Bright Tide Plumbing. Plain explanations, tidy work and honest advice for Houston homes.",
+        "h1": "Local plumbers who explain the problem before they fix it.",
+        "canonical": "http:\/\/127.0.0.1:8100\/about.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "Plumber",
+        "images": 6,
+        "img_missing_alt": 0,
+        "words": 310
+    },
+    "\/contact.php": {
+        "status": 200,
+        "title": "Contact | Bright Tide Plumbing, Plumber in Houston, TX",
+        "description": "Request a plumbing quote in Houston, TX and nearby. Call or send a few details and we will get back to you.",
+        "h1": "Tell us what is leaking, clogged or broken.",
+        "canonical": "http:\/\/127.0.0.1:8100\/contact.php",
+        "robots": "index, follow",
+        "og": 7,
+        "schema": "Plumber",
+        "images": 3,
+        "img_missing_alt": 0,
+        "words": 508
+    },
+    "\/thanks.php": {
+        "status": 200,
+        "title": "Thank you | Bright Tide Plumbing",
+        "description": "We got your request.",
+        "h1": "Got it. We are on it.",
+        "canonical": "http:\/\/127.0.0.1:8100\/thanks.php",
+        "robots": "noindex, follow",
+        "og": 7,
+        "schema": "Plumber",
+        "images": 1,
+        "img_missing_alt": 0,
+        "words": 117
+    },
+    "\/robots.txt": {
+        "status": 200
+    },
+    "\/sitemap.xml": {
+        "status": 200
+    },
+    "\/admin\/": {
+        "status": 302
+    }
+}

@@ -1,0 +1,7 @@
+data/*.db
+data/*.db-*
+data/*.log
+data/backups/
+public/uploads/
+*.log
+.env

@@ -1,0 +1,312 @@
+[
+    [
+        "01 H1 and paragraph change on public page",
+        true,
+        "status 302"
+    ],
+    [
+        "01b undo restores old text",
+        true,
+        ""
+    ],
+    [
+        "14a create page: saved and published",
+        true,
+        "\/zz-test-parent\/"
+    ],
+    [
+        "14b child under parent has nested URL",
+        true,
+        "\/zz-test-parent\/zz-test-child\/"
+    ],
+    [
+        "14c child page is public",
+        true,
+        ""
+    ],
+    [
+        "14d breadcrumb schema has parent",
+        true,
+        ""
+    ],
+    [
+        "14e sitemap lists new pages",
+        true,
+        ""
+    ],
+    [
+        "14f page appears in link picker",
+        true,
+        ""
+    ],
+    [
+        "02 bold, italic, h3, list, table render",
+        true,
+        ""
+    ],
+    [
+        "02b script tag stripped from rich text",
+        true,
+        ""
+    ],
+    [
+        "04 external link keeps new tab and rel",
+        true,
+        ""
+    ],
+    [
+        "03a internal link resolves to parent address",
+        true,
+        ""
+    ],
+    [
+        "03b old parent address 301s to new",
+        true,
+        ""
+    ],
+    [
+        "03c child moved too and old child URL 301s",
+        true,
+        "old 301 new 200"
+    ],
+    [
+        "03d link on child follows the new slug",
+        true,
+        ""
+    ],
+    [
+        "05 title, description, OG and Twitter match",
+        true,
+        ""
+    ],
+    [
+        "06 canonical, noindex and sitemap removal",
+        true,
+        ""
+    ],
+    [
+        "06b undo returns to index and sitemap",
+        true,
+        ""
+    ],
+    [
+        "07a upload creates media row, file, webp and sizes",
+        true,
+        "{\"id\":18,\"path\":\"uploads\\\/2026\\\/12\\\/zz-photo-fa1c41.jpg\",\"orig_name\":\"zz photo.jpg\",\"alt\":\"\",\"decorative\":0,\"w\":800,\"h\":600,\"bytes\":8290,\"mime\":\"image\\\/jpeg\",\"created_at\":\"2026-12-17 10:29:00\"}"
+    ],
+    [
+        "07b publish blocked when image has no alt",
+        true,
+        ""
+    ],
+    [
+        "07c with alt it publishes; alt and image in HTML",
+        true,
+        ""
+    ],
+    [
+        "07d replace keeps id, path and alt; new dimensions",
+        true,
+        ""
+    ],
+    [
+        "07e non-image upload refused",
+        true,
+        ""
+    ],
+    [
+        "08a hidden section disappears",
+        true,
+        ""
+    ],
+    [
+        "08b shown again",
+        true,
+        ""
+    ],
+    [
+        "08c reorder: areas now above pricing",
+        true,
+        ""
+    ],
+    [
+        "08d order restored",
+        true,
+        ""
+    ],
+    [
+        "08e stale editor save is refused with a warning",
+        true,
+        ""
+    ],
+    [
+        "09 menu item shows in header and footer on every page",
+        true,
+        ""
+    ],
+    [
+        "10 phone, hours changed on header, footer, contact and schema",
+        true,
+        ""
+    ],
+    [
+        "10b undo settings",
+        true,
+        ""
+    ],
+    [
+        "10c brand and city change reaches every public page, nothing old left",
+        true,
+        ""
+    ],
+    [
+        "10d SEO title pattern follows brand and city",
+        true,
+        ""
+    ],
+    [
+        "10e schema, areas count, WhatsApp and Facebook links follow Settings",
+        true,
+        ""
+    ],
+    [
+        "10f undo brand and city",
+        true,
+        ""
+    ],
+    [
+        "11 FAQ edit appears on page and in FAQPage schema",
+        true,
+        ""
+    ],
+    [
+        "11b FAQ schema only on owning page",
+        true,
+        ""
+    ],
+    [
+        "12a scheduled page is hidden before its time",
+        true,
+        ""
+    ],
+    [
+        "13a delete with 410 gives 410",
+        true,
+        ""
+    ],
+    [
+        "13b live page cannot be deleted without 301 or 410",
+        true,
+        ""
+    ],
+    [
+        "13c delete with 301 redirects",
+        true,
+        ""
+    ],
+    [
+        "13d restore from trash returns a draft",
+        true,
+        ""
+    ],
+    [
+        "15 restore older revision",
+        true,
+        ""
+    ],
+    [
+        "16a redirect works at once and chain is flattened",
+        true,
+        "http:\/\/127.0.0.1:8100\/about.php"
+    ],
+    [
+        "16b loop is refused",
+        true,
+        ""
+    ],
+    [
+        "16c CSV import (301 and 410)",
+        true,
+        ""
+    ],
+    [
+        "16d 404 appears in the log",
+        true,
+        ""
+    ],
+    [
+        "17a robots extra line added, protected lines intact, bare Disallow \/ dropped",
+        true,
+        ""
+    ],
+    [
+        "17b discourage: robots blocks all, noindex on pages, warning bar in admin",
+        true,
+        ""
+    ],
+    [
+        "17c switch off restores",
+        true,
+        ""
+    ],
+    [
+        "18a valid custom JSON-LD output",
+        true,
+        ""
+    ],
+    [
+        "18b invalid JSON refused",
+        true,
+        ""
+    ],
+    [
+        "B1 new service page is live with Service schema and breadcrumb",
+        true,
+        "code 200"
+    ],
+    [
+        "B2 service appears in home list, services page, quote form and sitemap",
+        true,
+        ""
+    ],
+    [
+        "B3 new area page starts as hidden placeholder, noindex",
+        true,
+        ""
+    ],
+    [
+        "B4 project saved and gallery uses it",
+        true,
+        ""
+    ],
+    [
+        "B5 quote form: redirects to thanks and creates enquiry",
+        true,
+        ""
+    ],
+    [
+        "B6 enquiry visible in dashboard, XSS escaped",
+        true,
+        ""
+    ],
+    [
+        "B7 email notice status recorded",
+        true,
+        "no notify email set"
+    ],
+    [
+        "B8 enquiry status change",
+        true,
+        ""
+    ],
+    [
+        "B9 form without valid CSRF is refused",
+        true,
+        ""
+    ],
+    [
+        "12b scheduled page goes live by itself and enters the sitemap",
+        true,
+        "code 200"
+    ]
+]
